@@ -1,0 +1,14 @@
+# Sanitized portfolio configuration; not an export of production secrets.
+name: portfolio-homarr
+services:
+  homarr:
+    image: ghcr.io/homarr-labs/homarr:latest@sha256:1f5b892aeef4ad0a4907f075777bbd0ce7120f4cdc53b9f3f028519250421aed
+    restart: unless-stopped
+    ports:
+    - 127.0.0.1:${HOMARR_PORT:-7575}:7575
+    environment:
+      SECRET_ENCRYPTION_KEY: ${SECRET_ENCRYPTION_KEY:?Generate a 64-character hex key}
+    volumes:
+    - homarr_data:/appdata
+volumes:
+  homarr_data: {}

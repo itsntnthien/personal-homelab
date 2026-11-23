@@ -1,0 +1,15 @@
+[Unit]
+Description=Check a configured local application health endpoint (example)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=oneshot
+User=homelab
+Group=homelab
+EnvironmentFile=/etc/homelab/healthcheck.env
+ExecStart=/usr/bin/curl --fail --silent --show-error --max-time 10 ${HEALTHCHECK_URL}
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true

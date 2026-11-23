@@ -1,0 +1,15 @@
+# Sanitized portfolio configuration; not an export of production secrets.
+name: portfolio-telegram-bot
+services:
+  telegram-bot:
+    image: ${BOT_IMAGE:?Build your bot image and set BOT_IMAGE}
+    restart: unless-stopped
+    user: node
+    ports:
+    - 127.0.0.1:${BOT_PORT:-3002}:3002
+    environment:
+      PORT: '3002'
+      NODE_ENV: production
+      TELEGRAM_BOT_TOKEN: ${TELEGRAM_BOT_TOKEN:?Set TELEGRAM_BOT_TOKEN}
+      TELEGRAM_CHAT_ID: ${TELEGRAM_CHAT_ID:?Set TELEGRAM_CHAT_ID}
+      TRADINGVIEW_WEBHOOK_SECRET: ${TRADINGVIEW_WEBHOOK_SECRET:?Set a webhook secret}

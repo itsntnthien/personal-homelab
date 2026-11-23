@@ -1,0 +1,17 @@
+{
+  "observed_date": "2026-11-23",
+  "source": "Docker image metadata on the original host; not registry verification",
+  "images": {
+    "postgres:16-alpine": "postgres:16-alpine@sha256:cf78e76683b9ca8c5733cbbdce6c9262b45b6767934dd0a95e671f9a0fc20685",
+    "postgres:17-alpine": "postgres:17-alpine@sha256:b0f9560a2de083e2cc7382e75f808c7381a32852a7ec49117deedb300e552b24",
+    "postgres:15-alpine": "postgres:15-alpine@sha256:fe0737ba566a2c5b2a28f34433c0a423261900ec17b9bf7ad115e1aae7e57f1b",
+    "redis:7-alpine": "redis:7-alpine@sha256:ff02b58f971e7d7d156a1267e283fcbbeee91773b6aa36c49dac28ecfe28eadf",
+    "dbeaver/cloudbeaver:26.2.1": "dbeaver/cloudbeaver:26.2.1@sha256:34b078483dac9502ed6a718a68c54368d55dd0abbc7b392d6e78b90f6a9ec3f6",
+    "ghcr.io/homarr-labs/homarr:latest": "ghcr.io/homarr-labs/homarr:latest@sha256:1f5b892aeef4ad0a4907f075777bbd0ce7120f4cdc53b9f3f028519250421aed",
+    "ghcr.io/neptunehub/audiomuse-ai:latest": "ghcr.io/neptunehub/audiomuse-ai:latest@sha256:58d7517724a9ea3eb63fb6c2df76e0f223d2e6092cd60714d4e0bad8d4418ca4",
+    "deluan/navidrome:latest": "deluan/navidrome:latest@sha256:9012939114fbb1bb641b81cf96dec5ded15f0aafefe8d47a511d7cb919658e40",
+    "adguard/adguardhome:latest": "adguard/adguardhome:latest@sha256:aba9e3bf0613be3ba3755e1fc311b126e2c24bec25e18b6483894a88283074f0",
+    "louislam/uptime-kuma:2": "louislam/uptime-kuma:2@sha256:3e24e96c89efff0e3a4b0698cbdd36c15ad3022371db57166e5588853002ee5c",
+    "portainer/portainer-ce:lts": "portainer/portainer-ce:lts@sha256:511f3f06c96fe3b993ebeaafde311c1959cae73a7ef825dba6397d51b450dffa"
+  }
+}

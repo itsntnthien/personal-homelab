@@ -1,0 +1,85 @@
+{
+  "results": [
+    {
+      "stack": "adguard",
+      "services": [
+        "adguardhome"
+      ],
+      "compose_validation": "PASS"
+    },
+    {
+      "stack": "audiomuse",
+      "services": [
+        "postgres",
+        "web",
+        "worker"
+      ],
+      "compose_validation": "PASS"
+    },
+    {
+      "stack": "backend-data",
+      "services": [
+        "postgres",
+        "redis"
+      ],
+      "compose_validation": "PASS"
+    },
+    {
+      "stack": "homarr",
+      "services": [
+        "homarr"
+      ],
+      "compose_validation": "PASS"
+    },
+    {
+      "stack": "monitoring",
+      "services": [
+        "uptime-kuma"
+      ],
+      "compose_validation": "PASS"
+    },
+    {
+      "stack": "navidrome",
+      "services": [
+        "navidrome"
+      ],
+      "compose_validation": "PASS"
+    },
+    {
+      "stack": "portainer",
+      "services": [
+        "portainer"
+      ],
+      "compose_validation": "PASS"
+    },
+    {
+      "stack": "scms-cloudbeaver",
+      "services": [
+        "cloudbeaver"
+      ],
+      "compose_validation": "PASS"
+    },
+    {
+      "stack": "scms-postgres",
+      "services": [
+        "postgres"
+      ],
+      "compose_validation": "PASS"
+    },
+    {
+      "stack": "telegram-bot",
+      "services": [
+        "telegram-bot"
+      ],
+      "compose_validation": "PASS"
+    }
+  ],
+  "required_password_check": "PASS",
+  "method": "Read-only docker compose config using stdin and sample environment values; no files written on remote host.",
+  "local_checks": {
+    "compose_policy": "PASS",
+    "systemd_static_structure": "PASS",
+    "private_value_patterns": "PASS",
+    "relative_document_links": "PASS"
+  }
+}

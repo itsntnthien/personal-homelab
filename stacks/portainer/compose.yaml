@@ -1,0 +1,13 @@
+# Sanitized portfolio configuration; not an export of production secrets.
+name: portfolio-portainer
+services:
+  portainer:
+    image: portainer/portainer-ce:lts@sha256:511f3f06c96fe3b993ebeaafde311c1959cae73a7ef825dba6397d51b450dffa
+    restart: unless-stopped
+    ports:
+    - 127.0.0.1:${PORTAINER_PORT:-9443}:9443
+    volumes:
+    - /var/run/docker.sock:/var/run/docker.sock
+    - portainer_data:/data
+volumes:
+  portainer_data: {}

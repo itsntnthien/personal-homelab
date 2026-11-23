@@ -1,0 +1,22 @@
+[Unit]
+Description=Personal homelab Python worker (example)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=homelab
+Group=homelab
+WorkingDirectory=/opt/homelab/worker
+EnvironmentFile=/etc/homelab/worker.env
+Environment=PYTHONUNBUFFERED=1
+ExecStart=/opt/homelab/worker/.venv/bin/python /opt/homelab/worker/main.py
+Restart=always
+RestartSec=10
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=full
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,18 @@
+# Sanitized portfolio configuration; not an export of production secrets.
+name: portfolio-navidrome
+services:
+  navidrome:
+    image: deluan/navidrome:latest@sha256:9012939114fbb1bb641b81cf96dec5ded15f0aafefe8d47a511d7cb919658e40
+    restart: unless-stopped
+    ports:
+    - 127.0.0.1:${NAVIDROME_PORT:-4533}:4533
+    volumes:
+    - navidrome_data:/data
+    - type: bind
+      source: ${MUSIC_DIRECTORY:?Set an existing music directory}
+      target: /music
+      read_only: true
+      bind:
+        create_host_path: false
+volumes:
+  navidrome_data: {}

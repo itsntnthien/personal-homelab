@@ -1,0 +1,23 @@
+# Sanitized portfolio configuration; not an export of production secrets.
+name: portfolio-scms-cloudbeaver
+services:
+  cloudbeaver:
+    image: dbeaver/cloudbeaver:26.2.1@sha256:34b078483dac9502ed6a718a68c54368d55dd0abbc7b392d6e78b90f6a9ec3f6
+    restart: unless-stopped
+    ports:
+    - 127.0.0.1:${CLOUDBEAVER_PORT:-8978}:8978
+    environment:
+      CB_SERVER_NAME: Homelab Database Console
+      CB_ADMIN_NAME: ${CB_ADMIN_NAME:-admin}
+      CB_ADMIN_PASSWORD: ${CB_ADMIN_PASSWORD:?Set CB_ADMIN_PASSWORD in .env}
+      CLOUDBEAVER_APP_ANONYMOUS_ACCESS_ENABLED: 'false'
+    volumes:
+    - workspace:/opt/cloudbeaver/workspace
+    networks:
+    - scms
+volumes:
+  workspace: {}
+networks:
+  scms:
+    external: true
+    name: portfolio-scms
