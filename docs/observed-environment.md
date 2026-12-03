@@ -50,3 +50,9 @@ Tailscale was online. Its Serve configuration included HTTPS proxying to local s
 - Database health checks and generic systemd examples are provided as public reference configuration, not asserted to be identical to the live configuration.
 - SCMS private initialization SQL, application binaries, and fine-grained database roles are not reproduced.
 - Public images are pinned to digests observed locally; the custom bot image must be supplied separately.
+
+## Service inventory checked on 3 December 2026
+
+The M720Q was checked through systemd and Docker. The XAUUSD signal bot, Exness collector, Legacy engine, Rust shadow service, ChartDesk private workspace, Telegram control bot, and dashboard export and observation services were running. The BTCUSD signal service was inactive and its collector was failed. The USTEC observer was running in dry-run mode with an old candle checkpoint.
+
+The host also ran Navidrome, AudioMuse and its worker, Homarr, AdGuard Home, Uptime Kuma, Portainer, the TradingView webhook, and the PostgreSQL, Redis and CloudBeaver services. The SCMS service used a JAR matching the local build artifact. Its source checkout was 192 commits behind the upstream main branch at the time of the check. The AudioMuse source checkout was 262 commits behind its upstream main branch. The container image carried no source revision label.
