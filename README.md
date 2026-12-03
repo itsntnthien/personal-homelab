@@ -6,6 +6,8 @@ An infrastructure portfolio by **Nguyễn Trần Ngọc Thiện**. This reposito
 
 The live environment was inspected over SSH on **23 November 2026**. These files are a reconstructed, public-safe reference, not a backup or an exact export of the running host. Application source code, credentials, databases, media, and private network identifiers are not included.
 
+[Hướng dẫn sử dụng repo bằng tiếng Việt](HUONG-DAN.md)
+
 ## What this project demonstrates
 
 - Operating an Ubuntu Linux server and managing applications through SSH and systemd.
